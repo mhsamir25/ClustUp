@@ -1,8 +1,8 @@
 [workspace]
 resolver = "2"
 members = [
-    "crates/clustup-core",
-    "crates/clustup-hardware",
+    "crates/clustup-core", "crates/clustup-discovery",
+    "crates/clustup-hardware", "crates/clustup-net",
 ]
 
 [workspace.package]
