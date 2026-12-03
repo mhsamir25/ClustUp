@@ -1,7 +1,29 @@
 [package]
 name = "clustup-net"
-edition.workspace = true
 version.workspace = true
+edition.workspace = true
 license.workspace = true
 
 [dependencies]
+anyhow.workspace = true
+base64.workspace = true
+bytes.workspace = true
+chacha20poly1305.workspace = true
+clustup-core.workspace = true
+clustup-discovery.workspace = true
+clustup-hardware.workspace = true
+dashmap.workspace = true
+ed25519-dalek.workspace = true
+hex.workspace = true
+quinn.workspace = true
+rand.workspace = true
+rcgen.workspace = true
+rustls.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+spake2.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+tracing.workspace = true
+uuid.workspace = true

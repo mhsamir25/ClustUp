@@ -1,8 +1,11 @@
 [workspace]
 resolver = "2"
 members = [
-    "crates/clustup-core", "crates/clustup-discovery",
-    "crates/clustup-hardware", "crates/clustup-net",
+    "crates/clustup-core",
+    "crates/clustup-hardware",
+    "crates/clustup-discovery",
+    "crates/clustup-net",
+    "apps/clustup-desktop/src-tauri",
 ]
 
 [workspace.package]
@@ -13,6 +16,9 @@ license = "MIT OR Apache-2.0"
 [workspace.dependencies]
 # Internal crates
 clustup-core = { path = "crates/clustup-core" }
+clustup-hardware = { path = "crates/clustup-hardware" }
+clustup-discovery = { path = "crates/clustup-discovery" }
+clustup-net = { path = "crates/clustup-net" }
 
 # Async & Concurrency
 tokio = { version = "1.44", features = ["rt-multi-thread", "macros", "net", "time", "sync", "fs", "signal"] }
