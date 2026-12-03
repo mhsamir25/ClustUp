@@ -3,7 +3,10 @@ pub mod phi;
 pub mod planner;
 pub mod types;
 
-pub use catalog::{verified_model_catalog, ModelCatalogEntry, ModelTier};
+pub use catalog::{ModelCatalogEntry, ModelTier, verified_model_catalog};
 pub use phi::PhiAccrualDetector;
-pub use planner::{CoverageStatus, LayerAssignment, LayerRange, ShardPlan};
+pub use planner::{
+    CoverageStatus, LayerAssignment, LayerRange, MemoryWeightedOverlapStrategy, PlanError,
+    ShardPlan,
+};
 pub use types::*;
