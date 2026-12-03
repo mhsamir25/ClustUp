@@ -1,0 +1,12 @@
+[package]
+name = "clustup-hardware"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+clustup-core.workspace = true
+sysinfo.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+metal = "0.31"
