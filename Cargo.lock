@@ -30,6 +30,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "clustup-discovery"
+version = "0.1.0"
+
+[[package]]
 name = "clustup-hardware"
 version = "0.1.0"
 dependencies = [
@@ -37,6 +41,10 @@ dependencies = [
  "metal",
  "sysinfo",
 ]
+
+[[package]]
+name = "clustup-net"
+version = "0.1.0"
 
 [[package]]
 name = "core-foundation"
